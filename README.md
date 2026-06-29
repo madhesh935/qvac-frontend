@@ -243,5 +243,3 @@ To deploy ResQMesh in an active crisis theater:
 
 - Detailed APIs, endpoints, and data formats are fully described in [docs/INTEGRATION.md](file:///c:/Users/madhesh/OneDrive/Desktop/qvac/resqmesh/docs/INTEGRATION.md).
 - Detailed manual configuration and troubleshooting instructions are found in [docs/SETUP.md](file:///c:/Users/madhesh/OneDrive/Desktop/qvac/resqmesh/docs/SETUP.md).
-#   v i b a t h o n  
- 
